@@ -6,6 +6,12 @@ HearthOwl organizes the current user's Windows desktop. Run it with the .NET 8 S
 dotnet run --project HearthOwl.csproj
 ```
 
+The application exits automatically when finished, without waiting for input.
+When running with the Visual Studio debugger (F5), enable **Tools > Options >
+Debugging > General > Automatically close the console when debugging stops**
+to close the console window as well. This is a per-user Visual Studio setting,
+not a project setting. Running from an existing terminal leaves that terminal open.
+
 Each run moves desktop files and folders into
 `Documents/HearthOwl/<year>/<English month>/<day>`, for example
 `Documents/HearthOwl/2026/December/08`. It creates a desktop shortcut to that
