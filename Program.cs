@@ -63,7 +63,7 @@ class Program
                 {
                     try
                     {
-                        if (ShortcutTargetsFolder(shell, item, root))
+                        if (ShortcutTargetsFolder(shell, item, destination))
                         {
                             hasShortcut = true;
                             continue;
@@ -89,7 +89,7 @@ class Program
                 dynamic shortcut = shell.CreateShortcut(shortcutPath);
                 try
                 {
-                    shortcut.TargetPath = root;
+                    shortcut.TargetPath = destination;
                     shortcut.Save();
                 }
                 finally
