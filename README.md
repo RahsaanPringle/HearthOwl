@@ -1,6 +1,7 @@
 # HearthOwl
 
-HearthOwl organizes the current user's Windows desktop. Run it with the .NET 8 SDK:
+HearthOwl organizes the current user's Windows desktop. Install the
+[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and run:
 
 ```shell
 dotnet run --project HearthOwl.csproj
